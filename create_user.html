@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Criar Usuário</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="user-page">
+  <div class="create-user">
+    <h2>Crie seu perfil 👤</h2>
+    <form action="/create_user" method="POST" enctype="multipart/form-data">
+      <input type="text" name="name" placeholder="Seu nome" required>
+      <textarea name="bio" placeholder="Escreva uma bio (opcional)"></textarea>
+      <input type="file" name="photo" accept="image/*">
+      <button type="submit">Entrar</button>
+    </form>
+  </div>
+</body>
+</html>
